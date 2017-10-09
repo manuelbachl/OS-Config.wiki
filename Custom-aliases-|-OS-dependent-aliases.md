@@ -1,3 +1,8 @@
+## Overview
+
+* [Linux](https://github.com/manuelbachl/OS-Config/wiki/Custom-aliases-%7C-OS-dependent-aliases#linux)
+* [MacOS](https://github.com/manuelbachl/OS-Config/wiki/Custom-aliases-%7C-OS-dependent-aliases#macos)
+
 ## Linux
 
 | Alias     | Replacement                                         | Description                                     |
