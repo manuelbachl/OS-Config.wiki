@@ -7,13 +7,13 @@
 
 | Alias | Replacement | Description |
 |-----------|-----------------------------------------------------|-------------------------------------------------|
-| `apt-get` | `sudo apt-get` | Simple enforcement of sudo when doing `apt-get` |
-| `updatey` | `sudo apt-get -y update` | Update with sudo and automatically select "yes" |
-| `update` | `sudo apt-get -y update && sudo apt-get -y upgrade` | Update on one command |
-| `remove` | `sudo apt-get --purge remove` | Uninstall packages including their data |
+| <code>apt-get</code> | <code>sudo apt-get</code> | Simple enforcement of sudo when doing <code>apt-get</code> |
+| <code>updatey</code> | <code>sudo apt-get -y update</code> | Update with sudo and automatically select "yes" |
+| <code>update</code> | <code>sudo apt-get -y update && sudo apt-get -y upgrade</code> | Update on one command |
+| <code>remove</code> | <code>sudo apt-get --purge remove</code> | Uninstall packages including their data |
 
 ## MacOS
 
 | Alias | Replacement | Description |
 |----------|---------------------------|--------------------|
-| `chrome` | `open -a "Google Chrome"` | Open google chrome |
+| <code>chrome</code> | <code>open -a "Google Chrome"</code> | Open google chrome |
