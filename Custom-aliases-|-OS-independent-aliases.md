@@ -4,17 +4,17 @@
 
 ### Shell/Terminal
 
-| Alias          | Replacement       | Description                 |
-|----------------|-------------------|-----------------------------|
-| `n`            | `nano`            | Shortcut for nano           |
-| `sn`           | `sudo nano`       | Shortcut for nano with sudo |
-| `edit`         | `nano`            | Shortcut for nano           |
-| `sedit`        | `sudo nano`       | Shortcut for nano with sudo |
-| `zshrc`        | `sedit ~/.zshrc`  | Edit .zshrc                 |
-| `bashrc`       | `sedit ~/.bashrc` | Edit .bashrc                |
-| `src` `reload` | `source ~/.zshrc` | Reload your zsh config      |
-| `c`            | `clear`           | Clear terminal              |
-| `h`            | `history`         | Show history                |
-| `q` `quit`     | `exit`            | Aliases for `exit`          |
+| Alias             | Replacement       | Description                 |
+|-------------------|-------------------|-----------------------------|
+| `n`               | `nano`            | Shortcut for nano           |
+| `sn`              | `sudo nano`       | Shortcut for nano with sudo |
+| `edit`            | `nano`            | Shortcut for nano           |
+| `sedit`           | `sudo nano`       | Shortcut for nano with sudo |
+| `zshrc`           | `sedit ~/.zshrc`  | Edit .zshrc                 |
+| `bashrc`          | `sedit ~/.bashrc` | Edit .bashrc                |
+| `src` or `reload` | `source ~/.zshrc` | Reload your zsh config      |
+| `c`               | `clear`           | Clear terminal              |
+| `h`               | `history`         | Show history                |
+| `q` or `quit`     | `exit`            | Aliases for `exit`          |
 
 ###
