@@ -65,7 +65,7 @@
 | `.7` | `../../../../../../..` | Move 7 levels up |
 | `.8` | `../../../../../../../..` | Move 8 levels up |
 | `.9` | `../../../../../../../../..` | Move 9 levels up |
-| `cpwd` | `pwd | xclip -selection clipboard` | Copy the current working directory to the clipboard *(requires xclip to be installed)* |
+| `cpwd` | `pwd &#124; xclip -selection clipboard` | Copy the current working directory to the clipboard *(requires xclip to be installed)* |
 
 ### List files/directories
 
@@ -75,7 +75,7 @@
 | `lh` | `ls -lahXG` | Use a long listing format but human readable |
 | `l.` | `ls -lad .* --color=auto` | Show hidden files |
 | `lsa` | `ls -lAhF --group-directories-first` | Group directories first |
-| `tree` | `ls -R | grep ":$" | sed -e 's/:$//' -e 's/[^-][^\/]*\//--/g' -e 's/^/,/' -e 's/-/|/'` | Display the directory structure recursively in a tree format |
+| `tree` | `ls -R &#124; grep ":$" &#124; sed -e 's/:$//' -e 's/[^-][^\/]*\//--/g' -e 's/^/,/' -e 's/-/&#124;/'` | Display the directory structure recursively in a tree format |
 
 ### File/directory manipulation
 
@@ -103,9 +103,9 @@
 | `genpub` | `ssh-keygen -t rsa -b 4096` | Generate public-keypair |
 | `spubkey` | `cat ~/.ssh/id_rsa.pub` | Show public key |
 | `showpubkey` | `spubkey` | Show public key |
-| `cpubkey` | `spubkey | xclip -selection clipboard` | Copy public key to clipboard *(requires xclip to be installed)* |
+| `cpubkey` | `spubkey &#124; xclip -selection clipboard` | Copy public key to clipboard *(requires xclip to be installed)* |
 | `copypubkey` | `cpubkey` | Copy public key to clipboard *(requires xclip to be installed)* |
 | `sprivkey` | `cat ~/.ssh/id_rsa` | Show private key |
 | `showprivkey` | `sprivkey` | Show private key |
-| `cprivkey` | `sprivkey | xclip -selection clipboard` | Copy public key to clipboard *(requires xclip to be installed)* |
+| `cprivkey` | `sprivkey &#124; xclip -selection clipboard` | Copy public key to clipboard *(requires xclip to be installed)* |
 | `copyprivkey` | `cprivkey` | Copy public key to clipboard *(requires xclip to be installed)* |
